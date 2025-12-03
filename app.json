@@ -1,0 +1,30 @@
+{
+  "expo": {
+    "name": "food_dispensador",
+    "slug": "food_dispensador",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/Food_logo.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/Food_logo.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "package": "com.maripoli09.fooddispensador",
+        "foregroundImage": "./assets/Food_logo.png",
+        "backgroundColor": "#ffffff"
+      },
+      "edgeToEdgeEnabled": true
+    },
+    "web": {
+      "favicon": "./assets/Food_logo.png"
+    }
+  }
+}
